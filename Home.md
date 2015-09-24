@@ -10,4 +10,4 @@
 
 ### Meetups / Discussions
 
-* Berlin 1: [[What Makes a Micro Module?]]
+* [[Berlin 1]]: What Makes a Micro Module?
