@@ -1,5 +1,5 @@
-Project Name  | Language      | By (GH Names)   | Meetup No. | Link to Project
-------------- | ------------- | --------------- | -----------|----------------
-better-array  | JavaScript    | @janlelis       | 1          | https://github.com/janlelis/better-array
-...           | ...           | ...             | ...        |
-...           | ...           | ...             | ...        |
+Project Name + Link  | Language      | By - GH Name(s) | Meetup No. | Description
+-------------------- | ------------- | --------------- | -----------|-----------------|
+[better-array](https://github.com/janlelis/better-array) | JavaScript | @janlelis | 1 | Optionally improve JavaScript array without monkey patching
+...                  | ...           | ...             | ...        | ...
+...                  | ...           | ...             | ...        | ...
