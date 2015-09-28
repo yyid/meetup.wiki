@@ -28,3 +28,9 @@
 ## Meetups / Discussions
 
 * [[1: What Makes a Micro Module?|1]]
+
+## Interesting Reads / Links
+
+* https://github.com/sindresorhus/ama/issues/10#issuecomment-117766328 "One-line node modules"
+* http://rosettacode.org/wiki/Rosetta_Code "Rosetta Code['s] idea is to present solutions to the same task in as many different languages as possible, to demonstrate how languages are similar and different, and to aid a person with a grounding in one approach to a problem in learning another"
+* https://github.com/aosabook/500lines "500 Lines or Less focuses on the design decisions and tradeoffs that experienced programmers make when they are writing code"
